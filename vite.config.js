@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  // Relative paths so GitHub Pages works from any repo name
-  base: './',
+  // Required for https://USERNAME.github.io/REPO/
+  base: '/sandraa/',
   plugins: [react(), tailwindcss()],
 })

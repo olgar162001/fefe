@@ -13,13 +13,13 @@ export const giftConfig = {
   // Background music
   // Place an mp3 in /public/music/ and set the path below.
   // Leave empty string to hide the music player.
-  musicUrl: '/music/background.mp3',
+  musicUrl: `${import.meta.env.BASE_URL}music/background.mp3`,
   musicTitle: 'Our Song',
 
   // Optional photos (place files in /public/photos/)
+  // Use: { src: `${import.meta.env.BASE_URL}photos/1.jpg`, caption: '...' }
   photos: [
-    // { src: '/photos/1.jpg', caption: 'One of my favorite moments' },
-    // { src: '/photos/2.jpg', caption: 'Just because you smiled' },
+    // { src: `${import.meta.env.BASE_URL}photos/1.jpg`, caption: 'One of my favorite moments' },
   ],
 
   // Relationship start
