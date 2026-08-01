@@ -1,0 +1,5 @@
+Place your background music file here as:
+
+  background.mp3
+
+Or update musicUrl in src/config/giftConfig.js
