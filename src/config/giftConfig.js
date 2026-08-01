@@ -5,7 +5,7 @@
 
 export const giftConfig = {
   // Her name (appears throughout the experience)
-  herName: 'Sandraa',
+  herName: 'Fefe',
 
   // Optional nickname for softer moments
   nickname: 'My Love',

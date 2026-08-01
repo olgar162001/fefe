@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   // Required for https://USERNAME.github.io/REPO/
-  base: '/sandraa/',
+  base: '/fefe/',
   plugins: [react(), tailwindcss()],
 })
