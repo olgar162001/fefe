@@ -1,0 +1,5 @@
+Add photos here (jpg/png/webp), then list them in src/config/giftConfig.js:
+
+  photos: [
+    { src: '/photos/1.jpg', caption: 'A quiet evening' },
+  ]
